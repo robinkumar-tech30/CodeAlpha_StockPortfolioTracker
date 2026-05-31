@@ -1,0 +1,5 @@
+===== STOCK PORTFOLIO REPORT =====
+
+AAPL | Quantity: 4 | Value: $720
+
+Total Investment Value: $720
